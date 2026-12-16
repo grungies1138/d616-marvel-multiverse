@@ -427,6 +427,11 @@
     "Actor": {
       "character": "Character",
       "deployable": "Deployable"
+    },
+    "Item": {
+      "power": "Power",
+      "gear": "Gear",
+      "trait": "Trait"
     }
   }
 }

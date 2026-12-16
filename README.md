@@ -98,6 +98,20 @@ publisher — built for homebrew/original characters and personal home-game use.
   mechanical summary (action, duration, cost, Edge/Trouble trigger) and its full
   Effect text on hover, without needing to open the item's own sheet.
 
+## 1.13.0 — Wickfield Eight Rank 3 advancement and the Unmade
+
+Rank 3 advancement for the Wickfield Eight, and a new set of adversaries for the campaign.
+
+- **Homebrew:** a "Rank 3 Advancement" folder with 24 items, two powers and a trait for each hero (Bulwark, Ricochet, Wisp, Nightglass, Circuit, Amberlight, Permafrost and The Latch).
+- **Journals:** a "Wickfield Eight — Rank 3 Advancement" entry with an overview of what Rank 3 grants and one page per hero.
+- **Adversaries:** a new "The Unmade" folder with four Rank 3-4 adversaries (Slate, Kiln, Rampart and Murmur), each with powers, traits and Narrator notes. The Adversaries compendium is now **GM-only** by default.
+- **Focus cap:** Nightglass's Eclipse and Amberlight's Radiant Pulse cost 15 Focus, the most a Rank 3 character can spend on one use.
+- **Fix:** item sheet titles now show "Power", "Gear" and "Trait" instead of the raw type key.
+
+## 1.12.3 — Fix: Nightglass can now cast Shadow Snare
+
+Nightglass is Rank 2, so the Focus spending limit (5 x Rank = 10 per use) blocked **Shadow Snare**, which cost the book's 20 Focus. On her pregen it now costs **10 Focus**, with a note in the item's effect text. The Homebrew library item and the powers reference keep the book's 20.
+
 ## 1.12.2 — New adversary: Bank Robber
 
 The Adversaries compendium gains a **Bank Robber** henchman template (Rank 1) for a robbery scene.
